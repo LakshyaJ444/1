@@ -1,0 +1,1 @@
+<h1>{{movie['title']}} at {{theater['name']}}</h1><form method='post'>{% for s in seats %}<input type='checkbox' name='seats' value='{{s['id']}}' {% if s['booked'] %}disabled{% endif %}>Seat {{s['row']}}-{{s['col']}}<br>{% endfor %}<button>Book</button></form>

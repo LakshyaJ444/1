@@ -1,0 +1,1 @@
+<h1>{{movie['title']}}</h1>{% for t in theaters %}<p><a href='/book/{{movie['id']}}/{{t['id']}}'>{{t['name']}}</a></p>{% endfor %}
